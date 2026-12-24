@@ -1,0 +1,231 @@
+
+/* ===== SafeHer Login Page ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fff7fa 0%, #ffe4ee 100%);
+  font-family: Arial, Helvetica, sans-serif;
+  color: #24151d;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 42px 38px;
+  background: #ffffff;
+  border: 1px solid #f6dce6;
+  border-radius: 24px;
+  box-shadow: 0 20px 55px rgba(100, 35, 65, 0.13);
+}
+
+/* Logo */
+
+.login-logo {
+  display: block;
+  margin-bottom: 28px;
+  text-align: center;
+  color: #24151d;
+  font-size: 29px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.login-logo span {
+  color: #d81b60;
+}
+
+/* Heading */
+
+.login-card h1 {
+  margin: 0 0 10px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.login-subtitle {
+  margin: 0 0 30px;
+  color: #806c76;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Form fields */
+
+.input-group {
+  margin-bottom: 21px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 9px;
+  color: #3d2933;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.input-group input {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 15px;
+  border: 1px solid #e8d3dd;
+  border-radius: 10px;
+  outline: none;
+  background: #fffafd;
+  color: #24151d;
+  font-family: inherit;
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-group input::placeholder {
+  color: #a99aa2;
+}
+
+.input-group input:focus {
+  border-color: #d81b60;
+  box-shadow: 0 0 0 3px rgba(216, 27, 96, 0.1);
+  background: #ffffff;
+}
+
+/* Remember me and forgot password */
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 5px 0 25px;
+  font-size: 12px;
+}
+
+.login-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #68545e;
+  cursor: pointer;
+}
+
+.login-options input[type="checkbox"] {
+  accent-color: #d81b60;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.login-options a,
+.login-options .text-link {
+  color: #d81b60;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-options .text-link {
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.login-options a:hover,
+.login-options .text-link:hover {
+  text-decoration: underline;
+}
+
+/* Login button */
+
+.login-submit {
+  width: 100%;
+  min-height: 49px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 28px;
+  background: #d81b60;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(216, 27, 96, 0.2);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.login-submit:hover {
+  background: #b91551;
+  transform: translateY(-2px);
+}
+
+.login-submit:focus-visible {
+  outline: 3px solid #f3a7c5;
+  outline-offset: 3px;
+}
+
+/* Validation message */
+
+.login-message {
+  margin: 0 0 16px;
+  color: #b91551;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Create account */
+
+.signup-text {
+  margin: 25px 0 0;
+  color: #806c76;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.signup-text a {
+  color: #d81b60;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 480px) {
+  .login-page {
+    padding: 20px 14px;
+  }
+
+  .login-card {
+    padding: 32px 22px;
+    border-radius: 20px;
+  }
+
+  .login-card h1 {
+    font-size: 28px;
+  }
+
+  .login-logo {
+    font-size: 26px;
+  }
+
+  .login-options {
+    font-size: 11px;
+  }
+}

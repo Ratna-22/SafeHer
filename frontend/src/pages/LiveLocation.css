@@ -1,0 +1,297 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.location-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff7fa, #fceaf1);
+  font-family: Arial, sans-serif;
+  color: #30202a;
+}
+
+/* Navbar */
+.location-nav {
+  width: 100%;
+  min-height: 75px;
+  padding: 16px 7%;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 2px 12px rgba(80, 30, 50, 0.07);
+}
+
+.location-logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #392b35;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.location-logo span {
+  color: #e45b91;
+}
+
+.location-back {
+  color: #d94c83;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.location-back:hover {
+  color: #ad285e;
+}
+
+/* Main Container */
+.location-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 55px 20px 65px;
+}
+
+/* Heading */
+.location-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.location-heading > span {
+  font-size: 34px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.location-heading h1 {
+  font-size: 38px;
+  margin: 0 0 14px;
+  color: #30202a;
+}
+
+.location-heading p {
+  font-size: 17px;
+  color: #806c76;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Location Card */
+.location-card {
+  background: #ffffff;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 38px 35px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 10px 35px rgba(160, 65, 105, 0.10);
+  border: 1px solid #f8dce8;
+}
+
+.location-icon {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.location-card h2 {
+  font-size: 25px;
+  margin: 0 0 13px;
+  color: #35232d;
+}
+
+.location-card > p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #806c76;
+  margin: 0 0 23px;
+}
+
+/* Button */
+.location-button {
+  display: inline-block;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ed70a0, #d94c83);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(217, 76, 131, 0.25);
+  transition: 0.3s ease;
+}
+
+.location-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(217, 76, 131, 0.3);
+}
+
+.location-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Error */
+.location-error {
+  color: #c62828 !important;
+  background: #fff0f0;
+  padding: 12px;
+  border-radius: 9px;
+  margin-top: 18px !important;
+}
+
+/* Location Details */
+.location-details {
+  margin-top: 28px;
+  padding: 24px;
+  background: #fff7fa;
+  border: 1px solid #f5d5e2;
+  border-radius: 15px;
+  text-align: left;
+}
+
+.location-details h3 {
+  text-align: center;
+  color: #d94c83;
+  font-size: 21px;
+  margin: 0 0 22px;
+}
+
+.location-details p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #57444f;
+  overflow-wrap: anywhere;
+  margin: 12px 0;
+}
+
+/* Google Maps Link */
+.map-link {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 22px auto;
+  padding: 12px 18px;
+  background: #ffffff;
+  color: #d94c83;
+  border: 1px solid #e98bb0;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.map-link:hover {
+  background: #d94c83;
+  color: #ffffff;
+}
+
+/* Map */
+.location-map {
+  width: 100%;
+  height: 300px;
+  display: block;
+  border: none;
+  border-radius: 14px;
+  margin-top: 18px;
+}
+
+/* Privacy Note */
+.location-note {
+  margin: 27px 0 0 !important;
+  padding: 14px;
+  background: #fff7fa;
+  border-radius: 10px;
+  color: #806c76 !important;
+  font-size: 14px !important;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .location-nav {
+    padding: 15px 5%;
+    min-height: 68px;
+  }
+
+  .location-logo {
+    font-size: 22px;
+  }
+
+  .location-back {
+    font-size: 12px;
+    text-align: right;
+  }
+
+  .location-container {
+    padding: 38px 16px 45px;
+  }
+
+  .location-heading {
+    margin-bottom: 25px;
+  }
+
+  .location-heading h1 {
+    font-size: 30px;
+  }
+
+  .location-heading p {
+    font-size: 14px;
+  }
+
+  .location-card {
+    padding: 28px 18px;
+    border-radius: 18px;
+  }
+
+  .location-card h2 {
+    font-size: 21px;
+  }
+
+  .location-card > p {
+    font-size: 14px;
+  }
+
+  .location-button {
+    width: 100%;
+    padding: 15px 12px;
+    font-size: 15px;
+  }
+
+  .location-details {
+    padding: 17px 13px;
+  }
+
+  .location-details p {
+    font-size: 13px;
+  }
+
+  .location-map {
+    height: 240px;
+  }
+
+  .location-note {
+    font-size: 12px !important;
+  }
+}
+
+@media (max-width: 350px) {
+  .location-logo {
+    font-size: 19px;
+  }
+
+  .location-back {
+    font-size: 11px;
+  }
+
+  .location-heading h1 {
+    font-size: 27px;
+  }
+}
