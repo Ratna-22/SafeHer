@@ -184,7 +184,7 @@ http://localhost:5173
 
 **Project Type:** Women Safety Web Application
 
-**Developed By:** Ratna Awasthi and Team
+**Developed By:** Ratna Awasthi
 
 **GitHub Repository:**  
 https://github.com/Ratna-22/SafeHer
